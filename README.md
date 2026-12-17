@@ -6,24 +6,23 @@ Passionate about solving problems, building impactful projects, and continuously
 
 ---
 
-## 🌟 About Me
+##  About Me
 
-🎓 Bachelor's in Computer Applications (BCA)
+ Bachelor's in Computer Applications (BCA)
 
-💻 Interested in Software Development, UI/UX Design, and Artificial Intelligence
+ Interested in Software Development, UI/UX Design, and Artificial Intelligence
 
-🌱 Currently learning:
-- Data Analysis
+ Currently learning:
 - Web Development
 - Artificial Intelligence
 - UI/UX Design
 
-🚀 Always eager to learn, explore new technologies, and contribute to impactful projects.
+ Always eager to learn, explore new technologies, and contribute to impactful projects.
 
-📫 Reach me at: **ashmitakhanal306@gmail.com**
+ Reach me at: **ashmitakhanal306@gmail.com**
   
 
-## 🤝 Connect with Me
+##  Connect with Me
 
 <p align="left">
 <a href="https://github.com/ashmitakhanal306" target="_blank">
@@ -45,13 +44,13 @@ Passionate about solving problems, building impactful projects, and continuously
 </a>
 </p>
 
-## 💻 Tech Stack
+##  Tech Stack
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### 👨‍💻 Programming Languages
+###  Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=c,java,python,javascript,php" />
 </p>
@@ -60,7 +59,7 @@ Passionate about solving problems, building impactful projects, and continuously
 
 <td valign="top" width="50%">
 
-### 🌐 Frontend Development
+###  Frontend Development
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
 </p>
@@ -71,7 +70,7 @@ Passionate about solving problems, building impactful projects, and continuously
 <tr>
 <td valign="top">
 
-### ⚙️ Backend Development
+###  Backend Development
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
@@ -80,7 +79,7 @@ Passionate about solving problems, building impactful projects, and continuously
 
 <td valign="top">
 
-### 🗄️ Databases
+###  Databases
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 </p>
@@ -91,7 +90,7 @@ Passionate about solving problems, building impactful projects, and continuously
 <tr>
 <td valign="top">
 
-### 📊 Data Analysis & AI
+###  Data Analysis & AI
 <p>
   <img src="https://skillicons.dev/icons?i=python,tensorflow" />
 </p>
@@ -108,7 +107,7 @@ Passionate about solving problems, building impactful projects, and continuously
 
 <td valign="top">
 
-### 🎨 Design & Creative Tools
+###  Design & Creative Tools
 <p>
   <img src="https://skillicons.dev/icons?i=figma" />
 </p>
@@ -125,7 +124,7 @@ Passionate about solving problems, building impactful projects, and continuously
 <tr>
 <td colspan="2">
 
-### 🛠️ Tools & Platforms
+###  Tools & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=github,vscode" />
 </p>
@@ -138,23 +137,22 @@ Passionate about solving problems, building impactful projects, and continuously
 </tr>
 </table>
 
-## 🎯 Areas of Interest
+##  Areas of Interest
 
-- 💻 Software Development
-- 📊 Data Analysis
-- 🤖 Artificial Intelligence & Vibe Coding
-- 🎨 UI/UX Design
-- 🌐 Full Stack Web Development
+-  Software Development
+-  AI Tools & Vibe Coding
+-  UI/UX Design
+-  Full Stack Web Development
 
 
-## 📈 Contribution Graph
+##  Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashmitakhanal306&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
