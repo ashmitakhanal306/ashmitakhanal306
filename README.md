@@ -14,8 +14,9 @@ Passionate about solving problems, building impactful projects, and continuously
 
  Currently learning:
 - Web Development
-- Artificial Intelligence
+- AI Tools
 - UI/UX Design
+- Graphic Designing
 
  Always eager to learn, explore new technologies, and contribute to impactful projects.
 
@@ -32,10 +33,6 @@ Passionate about solving problems, building impactful projects, and continuously
 
 <a href="https://linkedin.com/in/ashmita-khanal-7460b4331" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-
-<a href="https://www.instagram.com/ashmitakhanal_/" target="_blank">
-<img src="https://cdn.simpleicons.org/instagram" height="40"/>
 </a>
 
 
@@ -87,25 +84,6 @@ Passionate about solving problems, building impactful projects, and continuously
 </td>
 </tr>
 
-<tr>
-<td valign="top">
-
-###  Data Analysis & AI
-<p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
-</td>
-
-<td valign="top">
 
 ###  Design & Creative Tools
 <p>
@@ -127,10 +105,6 @@ Passionate about solving problems, building impactful projects, and continuously
 ###  Tools & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=github,vscode" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Python_IDLE-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 </td>
@@ -157,4 +131,4 @@ Passionate about solving problems, building impactful projects, and continuously
 | **Road Accident Analysis** | Representayion of road accidents happening in Delhi in 2024. | Jupiter Notebook, Pandas, Numpy, Matplotlib, Scikit-learn, TensorFlow |
 
 
-💻 Build  📊 Analyze  🎨 Design  🤖 Innovate
+ Build   Analyze   Design   Innovate
