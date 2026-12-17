@@ -145,12 +145,6 @@ Passionate about solving problems, building impactful projects, and continuously
 -  Full Stack Web Development
 
 
-##  Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashmitakhanal306&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
-
 
 ##  Featured Projects
 
